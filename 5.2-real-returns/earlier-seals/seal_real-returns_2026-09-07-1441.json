@@ -1,0 +1,32 @@
+{
+  "sealed_utc": "2026-09-07T14:41:38+00:00",
+  "combined_sha256": "77c44451f2b5a3c3d62dcf56ef4c830d59bde474852b913dd9e604957ad441c8",
+  "files": {
+    "preregistration.md": {
+      "sha256": "6906de7668d9f5a245b1b471a2f0360132419fe2a3167c6c292c0a32d1d2345a",
+      "bytes": 25866
+    },
+    "config.yaml": {
+      "sha256": "4e904740bf5e661a89a53966e2463ff1d8eeb9bbe02cb5b774b070a63bcb345f",
+      "bytes": 5711
+    },
+    "splits.json": {
+      "sha256": "78083f4169e191e024dcea758ebe3f00498ec5d1cc6e4f7cd70b4710864f5357",
+      "bytes": 694
+    },
+    "data_snapshot/SP500_FRED.csv": {
+      "sha256": "5e5c2cd54ecbb6b7bc70cf04f132af04892b67f3285505dd5135d43cb64b77e2",
+      "bytes": 48903
+    },
+    "data_snapshot/VIX_History_Cboe.csv": {
+      "sha256": "0ee780c5012f89b31628447fad5fe6687b557414bc13b881b559505126f12eb7",
+      "bytes": 471136
+    }
+  },
+  "supersedes": {
+    "sealed_utc": "2026-08-05T23:06:16+00:00",
+    "combined_sha256": "e19f2dc4bb76c8338e2a2c3816ebf7c0fee3282fd6af3df6f791a33534f6d605",
+    "archived_as": "seal_history/seal_20260805T230616+0000.json"
+  },
+  "scope": "Proves these files are unchanged since the timestamp. Does not prove the design predates the data: the pre-registration date of 5 August 2026 falls after the 31 July 2026 dataset endpoint, as stated in preregistration.md."
+}

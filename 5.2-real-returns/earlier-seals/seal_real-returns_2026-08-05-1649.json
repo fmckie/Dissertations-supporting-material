@@ -1,0 +1,27 @@
+{
+  "sealed_utc": "2026-08-05T16:49:46+00:00",
+  "combined_sha256": "d453256c6ae489c518968af12f703c48592051989f5eecca5f1c3db268dca1f1",
+  "files": {
+    "preregistration.md": {
+      "sha256": "e4db20f55c848b94c65d32dc870c8e4a72ae1d3ee2c8d4a2711d95d56d534823",
+      "bytes": 12789
+    },
+    "config.yaml": {
+      "sha256": "e9132a2bb0d463789fa674bb2a938024db80896fbb38bd1603dad505b788991f",
+      "bytes": 2757
+    },
+    "splits.json": {
+      "sha256": "78083f4169e191e024dcea758ebe3f00498ec5d1cc6e4f7cd70b4710864f5357",
+      "bytes": 694
+    },
+    "data_snapshot/SP500_FRED.csv": {
+      "sha256": "5e5c2cd54ecbb6b7bc70cf04f132af04892b67f3285505dd5135d43cb64b77e2",
+      "bytes": 48903
+    },
+    "data_snapshot/VIX_History_Cboe.csv": {
+      "sha256": "0ee780c5012f89b31628447fad5fe6687b557414bc13b881b559505126f12eb7",
+      "bytes": 471136
+    }
+  },
+  "scope": "Proves these files are unchanged since the timestamp. Does not prove the design predates the data: the pre-registration date of 5 August 2026 falls after the 31 July 2026 dataset endpoint, as stated in preregistration.md."
+}

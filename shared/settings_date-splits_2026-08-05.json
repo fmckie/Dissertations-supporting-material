@@ -1,0 +1,52 @@
+{
+  "n_usable": 458,
+  "warmup_sessions": 21,
+  "index_bounds": {
+    "train": [
+      0,
+      274
+    ],
+    "calib": [
+      274,
+      365
+    ],
+    "test": [
+      365,
+      458
+    ]
+  },
+  "counts": {
+    "train": 274,
+    "calib": 91,
+    "test": 93
+  },
+  "dates": {
+    "train": [
+      "2024-10-02",
+      "2025-11-04"
+    ],
+    "calib": [
+      "2025-11-05",
+      "2026-03-18"
+    ],
+    "test": [
+      "2026-03-19",
+      "2026-07-31"
+    ]
+  },
+  "label_mean": {
+    "train": 0.573,
+    "calib": 0.5275,
+    "test": 0.5806
+  },
+  "features_pending": [
+    "ret_1",
+    "absret_1",
+    "rv_5",
+    "rv_20",
+    "rv_ratio",
+    "vix_level",
+    "vix_chg_1",
+    "streak"
+  ]
+}

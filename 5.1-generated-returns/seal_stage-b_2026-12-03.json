@@ -1,0 +1,26 @@
+{
+  "reader_edition": "Reader checks, 2026-12-11. Dates and decisions refer to the originals. These digests do not establish prior registration or grant permission to run.",
+  "schema_version": 1,
+  "study": "Stage B",
+  "sealed": true,
+  "sealed_at_utc": "2026-12-03T11:34:39Z",
+  "deadline": {
+    "source": "Planning/Note - Stage B Go or No-Go Rule, 30 November 2026.md",
+    "rule": "Stage B does not run unless its protocol is sealed by the end of 2 December 2026",
+    "read_as_before_utc": "2026-12-03T00:00:00Z",
+    "seal_is": "after the deadline"
+  },
+  "go_no_go_gate": {
+    "source": "Planning/Note - Stage B Go or No-Go Rule, 30 November 2026.md",
+    "threshold": 0.722,
+    "printed": 0.706,
+    "verdict": "no-go",
+    "statement": "The gate failed and stays failed. I decided to run Stage B despite that result."
+  },
+  "sha256": {
+    "Planning/Preregistration - Stage B, Stronger Lag-One Paths.md": "bf7fe150b66057f430b4bbb3f327928d932406df748abb8db50c0be4088edc31",
+    "colab_stage_b.ipynb": "33bcb1d5e5747ae30785d209d143be447fa88935483fb7d8b968f7dd30935baa",
+    "study1s/xnys_sessions_20240903_20260731.csv": "4e3d9cfbb9315580f3856cfbbb31fd27f26ea6ad75aed3524b3bfbd744a6c6a9"
+  },
+  "design_sha256": "9bb1e882bbafbc60d4a2957c27926837bab42b93a2977da3b4df113f1f0ed35a"
+}

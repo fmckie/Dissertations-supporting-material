@@ -1,0 +1,13 @@
+{
+  "reader_edition": "Reader checks, 2026-12-11. Dates and decisions refer to the originals. These digests do not establish prior registration or grant permission to run.",
+  "schema_version": 1,
+  "study": "Study 1S",
+  "sealed": true,
+  "generation_authorised": true,
+  "sealed_at_utc": "2026-10-07T17:01:51Z",
+  "sha256": {
+    "Planning/Preregistration - Study 1S, Synthetic Replication, 24 September 2026.md": "597b505408c81ebe8351fafb4abea6ca8175d7de2f8ce757cb849b9bca862d4f",
+    "colab_study1s_generators.ipynb": "1809355ad5519d1b555f869e31118aa25e1151fe393e873a0bffba09fcc95c9a",
+    "study1s/xnys_sessions_20240903_20260731.csv": "4e3d9cfbb9315580f3856cfbbb31fd27f26ea6ad75aed3524b3bfbd744a6c6a9"
+  }
+}

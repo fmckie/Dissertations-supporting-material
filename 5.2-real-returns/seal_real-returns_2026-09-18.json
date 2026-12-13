@@ -1,0 +1,33 @@
+{
+  "reader_edition": "Reader checks, 2026-12-11. Dates and decisions refer to the originals. These digests do not establish prior registration or grant permission to run.",
+  "sealed_utc": "2026-09-18T09:22:23+00:00",
+  "combined_sha256": "00e6e82f57beba42545aa768ed6f1f5c0b45e8dfc7eaa7695b0b0014de19470f",
+  "files": {
+    "preregistration.md": {
+      "sha256": "0062e31083b5b177aae1052b215ab130776629b248664960281197f7ee0148d7",
+      "bytes": 40307
+    },
+    "config.yaml": {
+      "sha256": "2ee116496991e7382a131dce5ebbd1ef643349852c782ac67bb7d0a065bc5d49",
+      "bytes": 5800
+    },
+    "splits.json": {
+      "sha256": "78083f4169e191e024dcea758ebe3f00498ec5d1cc6e4f7cd70b4710864f5357",
+      "bytes": 694
+    },
+    "data_snapshot/SP500_FRED.csv": {
+      "sha256": "5e5c2cd54ecbb6b7bc70cf04f132af04892b67f3285505dd5135d43cb64b77e2",
+      "bytes": 48903
+    },
+    "data_snapshot/VIX_History_Cboe.csv": {
+      "sha256": "0ee780c5012f89b31628447fad5fe6687b557414bc13b881b559505126f12eb7",
+      "bytes": 471136
+    }
+  },
+  "supersedes": {
+    "sealed_utc": "2026-09-07T14:41:38+00:00",
+    "combined_sha256": "77c44451f2b5a3c3d62dcf56ef4c830d59bde474852b913dd9e604957ad441c8",
+    "archived_as": "seal_history/seal_20260907T144138+0000.json"
+  },
+  "scope": "The price files are not included. Their entries refer to the original snapshots. Registration on 5 August 2026 followed the end of the data on 31 July 2026."
+}
